@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<h2>Available Events</h2>
+
+{% for event in events %}
+    <h3>{{ event[1] }}</h3>
+    <p>Date: {{ event[2] }}</p>
+    <p>Location: {{ event[3] }}</p>
+
+    <form action="/book/{{ event[0] }}" method="POST">
+        Enter Your Email: <input type="email" name="email">
+        <button type="submit">Book Ticket</button>
+    </form>
+
+    <hr>
+{% endfor %}
+
+<a href="/">Go Home</a>
+</body>
+</html>

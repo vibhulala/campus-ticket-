@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<h2>Scan Ticket</h2>
+
+<form method="POST">
+    Enter Ticket ID: <input type="text" name="ticket_id">
+    <button type="submit">Verify</button>
+</form>
+
+<br>
+<a href="/">Go Home</a>
+</body>
+</html>
